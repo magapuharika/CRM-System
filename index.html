@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harika CRM Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+<h1>Harika CRM Dashboard</h1>
+
+<p>Customer Relationship Management System</p>
+
+</header>
+
+<div class="container">
+
+<div class="form-section">
+
+<h2>Add Customer</h2>
+
+<input type="text" id="name" placeholder="Customer Name">
+
+<input type="email" id="email" placeholder="Email Address">
+
+<input type="text" id="phone" placeholder="Phone Number">
+
+<select id="status">
+<option>Active</option>
+<option>Inactive</option>
+</select>
+
+<button onclick="addCustomer()">Add Customer</button>
+
+</div>
+
+<div class="table-section">
+
+<h2>Customer Records</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search Customer..."
+onkeyup="searchCustomer()">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="customerTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Harika CRM System</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
